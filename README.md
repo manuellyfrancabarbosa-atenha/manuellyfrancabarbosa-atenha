@@ -1,4 +1,4 @@
-# Olá! Eu sou a Manuelly Barbosa 👋
+# Eu sou a Manuelly Barbosa 👋
 
 🎓 Estudante de Engenharia de Software.
 
