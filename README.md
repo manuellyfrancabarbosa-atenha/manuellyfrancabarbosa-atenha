@@ -2,7 +2,7 @@
   <img src="./robot-header.svg" width="100%" alt="Robô futurista"/>
 </p>
 
-# Olá! Eu sou a Manuelly Barbosa 👋
+# Olá! Eu sou a Manuelly Barbosa bem vindo(a). 👋
 
 🎓 Estudante de Engenharia de Software.
 
