@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs>
+  <linearGradient id="metal" x2="1" y2="1">
+    <stop stop-color="#647887"/>
+    <stop offset=".5" stop-color="#172633"/>
+    <stop offset="1" stop-color="#030609"/>
+  </linearGradient>
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect width="1000" height="300" fill="#05090e"/>
+<path d="M0 250H1000 M0 40H1000" stroke="#123b58" opacity=".5"/>
+<text x="55" y="105" fill="#fff" font-size="39" font-family="Arial" font-weight="bold">MANUELLY BARBOSA</text>
+<text x="58" y="145" fill="#00bfff" font-size="17" font-family="Arial" letter-spacing="3">CEO • RENEGADES • SOFTWARE ENGINEERING</text>
+<text x="58" y="205" fill="#8ba4b8" font-size="14" font-family="monospace">SYSTEM ONLINE_</text>
+<text x="58" y="230" fill="#8ba4b8" font-size="14" font-family="monospace">AUTONOMOUS UNIT 07 // SCANNING</text>
+<g transform="translate(710 10)">
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" repeatCount="indefinite"/>
+    <path d="M55 175L75 155H205L230 190L220 290H35L30 195Z" fill="url(#metal)" stroke="#7891a3" stroke-width="3"/>
+    <path d="M110 145V175H155V145" fill="#1b2d3b" stroke="#7891a3" stroke-width="3"/>
+    <path d="M70 50L88 12H177L200 50L190 135L165 160H95L70 135Z" fill="url(#metal)" stroke="#91a5b4" stroke-width="3"/>
+    <path d="M88 52L103 32H166L182 52L175 112L158 133H102L86 112Z" fill="#03070c" stroke="#476174" stroke-width="3"/>
+    <path d="M95 77L127 71L124 94L96 96Z M140 71L172 77L170 96L142 94Z" fill="#ff142f" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;.2;1" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M108 113H160 M115 122H153 M120 131H147" stroke="#a1b4c0" stroke-width="3"/>
+    <path d="M75 185L25 215L38 263 M205 185L250 215L235 263" stroke="#718797" stroke-width="15" stroke-linecap="round"/>
+    <circle cx="25" cy="215" r="12" fill="#142330" stroke="#00bfff" stroke-width="3"/>
+    <circle cx="250" cy="215" r="12" fill="#142330" stroke="#00bfff" stroke-width="3"/>
+    <path d="M90 190V260 M180 190V260" stroke="#00bfff" stroke-width="3" opacity=".8"/>
+    <circle cx="135" cy="230" r="9" fill="#00bfff" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <animateTransform attributeName="transform" type="rotate" values="-2 135 150;2 135 150;-2 135 150" dur="5s" repeatCount="indefinite"/>
+</g>
+<path d="M0 0H1000" stroke="#00bfff" stroke-width="2" opacity=".7">
+  <animate attributeName="d" values="M0 0H1000;M0 298H1000;M0 0H1000" dur="5s" repeatCount="indefinite"/>
+</path>
+</svg>
