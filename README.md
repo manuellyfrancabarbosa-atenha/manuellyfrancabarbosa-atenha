@@ -1,4 +1,6 @@
-![Manuelly Barbosa](https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:123D65,100:2196D2&height=220&section=header&text=Manuelly%20Barbosa&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CEO%20Renegades%20%7C%20Engenharia%20de%20Software&descAlignY=58&descSize=17)
+<p align="center">
+  <img src="./robot-header.svg" width="100%" alt="Robô futurista"/>
+</p>
 
 # Olá! Eu sou a Manuelly Barbosa 👋
 
